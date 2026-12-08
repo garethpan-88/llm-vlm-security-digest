@@ -1,5 +1,58 @@
 {
   "version": 1,
-  "papers": {},
-  "last_success": null
+  "papers": {
+    "doi:10.1145/3767308.3834945": {
+      "sent_at": "2026-12-08T11:55:25.522Z",
+      "formal": true
+    },
+    "title:eviguardevidenceguidedconnectorinterventionforcrossmodalsafetyunlearninginmultimodalllms": {
+      "sent_at": "2026-12-08T11:55:25.522Z",
+      "formal": true
+    },
+    "arxiv:2611.04878": {
+      "sent_at": "2026-12-08T11:55:25.522Z",
+      "formal": true
+    },
+    "doi:10.1109/tpami.2026.3747849": {
+      "sent_at": "2026-12-08T11:55:25.522Z",
+      "formal": true
+    },
+    "title:traceroutercausalsemanticroutingrealignmentviaoptimaltransport": {
+      "sent_at": "2026-12-08T11:55:25.522Z",
+      "formal": true
+    },
+    "arxiv:2611.07216": {
+      "sent_at": "2026-12-08T11:55:25.522Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2611.07216": {
+      "sent_at": "2026-12-08T11:55:25.522Z",
+      "formal": false
+    },
+    "title:compositionalunalignmentauditingsafetyinlargevisionlanguagemodels": {
+      "sent_at": "2026-12-08T11:55:25.522Z",
+      "formal": false
+    },
+    "doi:10.1145/3767308.3836055": {
+      "sent_at": "2026-12-08T11:55:25.522Z",
+      "formal": true
+    },
+    "title:insureinferencetimedefenseframeworkforsecuringagentsagainsthijacking": {
+      "sent_at": "2026-12-08T11:55:25.522Z",
+      "formal": true
+    },
+    "arxiv:2611.40293": {
+      "sent_at": "2026-12-08T11:55:25.522Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2611.40293": {
+      "sent_at": "2026-12-08T11:55:25.522Z",
+      "formal": false
+    },
+    "title:steeringframesinnocuouschangesthatsteermultimodallanguagemodels": {
+      "sent_at": "2026-12-08T11:55:25.522Z",
+      "formal": false
+    }
+  },
+  "last_success": "2026-12-08T11:55:25.522Z"
 }
