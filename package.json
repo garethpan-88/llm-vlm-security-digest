@@ -1,0 +1,13 @@
+{
+  "name": "llm-vlm-security-digest",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free daily LLM/VLM security paper discovery and Feishu digest, using Node.js built-ins only.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "preview": "node digest.mjs --dry-run",
+    "start": "node digest.mjs"
+  }
+}

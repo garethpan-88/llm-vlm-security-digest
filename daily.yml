@@ -1,0 +1,74 @@
+name: LLM-VLM 安全论文日报
+
+on:
+  schedule:
+    # UTC 06:17 = 北京时间 14:17，避开整点。
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'preview=只看检索结果；test=测试飞书；run=检索并推送'
+        type: choice
+        options: [preview, test, run]
+        default: preview
+
+permissions:
+  contents: write
+
+concurrency:
+  group: llm-vlm-security-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 获取程序与去重记录
+        uses: actions/checkout@v7
+
+      - name: 准备 Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: 验证筛选、去重与消息格式
+        run: node --test
+
+      - name: 运行论文日报
+        env:
+          MODE: ${{ inputs.mode || 'run' }}
+          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+          FEISHU_SIGNING_SECRET: ${{ secrets.FEISHU_SIGNING_SECRET }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: node digest.mjs --mode "$MODE"
+
+      - name: 将结果显示在本次运行页面
+        if: always()
+        shell: bash
+        run: |
+          if [ -f output/preview.txt ]; then
+            python3 - <<'PY'
+          import html, os
+          from pathlib import Path
+          text = Path('output/preview.txt').read_text(encoding='utf-8')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
+              f.write('<pre>' + html.escape(text) + '</pre>\n')
+          PY
+          fi
+
+      - name: 保存已推送记录和论文归档
+        if: always() && (github.event_name == 'schedule' || inputs.mode == 'run')
+        env:
+          BRANCH: ${{ github.ref_name }}
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update security paper digest and delivery history'
+            git pull --rebase origin "$BRANCH"
+            git push origin "HEAD:$BRANCH"
+          fi

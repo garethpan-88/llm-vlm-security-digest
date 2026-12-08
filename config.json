@@ -1,0 +1,66 @@
+{
+  "name": "LLM / VLM 安全论文日报",
+  "focus": "VLM 安全共享表征；LLM/VLM security、adversarial attack、jailbreak attack",
+  "timezone": "Asia/Shanghai",
+  "daily_limit": 5,
+  "max_surveys": 1,
+  "arxiv_lookback_days": 10,
+  "arxiv_rss_url": "https://rss.arxiv.org/atom/cs.CL+cs.CV+cs.CR+cs.AI+cs.LG",
+  "publication_lookback_days": 90,
+  "crossref_index_lookback_days": 14,
+  "per_page": 100,
+  "max_pages": 3,
+  "journals": [
+    { "name": "TIFS", "issn": "1556-6013" },
+    { "name": "TDSC", "issn": "1545-5971" },
+    { "name": "TPAMI", "issn": "0162-8828" }
+  ],
+  "preferred_venues": [
+    ["TIFS", "information forensics and security|\\btifs\\b"],
+    ["TDSC", "dependable and secure computing|\\btdsc\\b"],
+    ["TPAMI", "pattern analysis and machine intelligence|\\btpami\\b"],
+    ["IEEE S&P", "symposium on security and privacy|ieee.*security and privacy|\\bieee s.?p\\b"],
+    ["USENIX Security", "usenix security"],
+    ["CCS", "computer and communications security|\\bacm ccs\\b"],
+    ["NDSS", "network and distributed system security|\\bndss\\b"],
+    ["NeurIPS", "neural information processing systems|\\bneurips\\b|\\bnips\\b"],
+    ["ICML", "international conference on machine learning|\\bicml\\b"],
+    ["ICLR", "international conference on learning representations|\\biclr\\b"],
+    ["CVPR", "computer vision and pattern recognition|\\bcvpr\\b"],
+    ["ICCV", "international conference on computer vision|\\biccv\\b"],
+    ["ECCV", "european conference on computer vision|\\beccv\\b"],
+    ["EMNLP", "empirical methods in natural language processing|\\bemnlp\\b"],
+    ["NAACL", "north american chapter.*computational linguistics|\\bnaacl\\b"],
+    ["ACL", "annual meeting.*association for computational linguistics|\\bacl\\b"],
+    ["AAAI", "aaai conference|\\baaai\\b"],
+    ["IJCAI", "joint conference.*artificial intelligence|\\bijcai\\b"],
+    ["COLM", "conference on language modeling|\\bcolm\\b"],
+    ["ACM MM", "acm.*multimedia|\\bacm mm\\b"],
+    ["KDD", "knowledge discovery and data mining|\\bkdd\\b"],
+    ["WWW", "the web conference|world wide web conference"],
+    ["AISTATS", "artificial intelligence and statistics|\\baistats\\b"]
+  ],
+  "model_patterns": {
+    "vlm": "\\bvlms?\\b|\\bmllms?\\b|vision[ -]language|visual[ -]language|large vision|large multimodal|multimodal large language|\\bllava\\b|\\bqwen.?vl\\b|\\bgpt.?4[ov]\\b",
+    "llm": "\\bllms?\\b|large language|language models?|\\bchatgpt\\b|\\bllama\\b|\\bgpt[ -]?[345]\\b|\\bgemini\\b|\\bclaude\\b"
+  },
+  "explicit_safety_pattern": "refusal|red[ -]team|guardrails?|guard models?|safe(?:ty)?[ -]align|alignment (?:attack|vulnerability)|safety[ -](?:training|fine[ -]tuning|evaluation|benchmark|representation|subspace|direction|circuit|neuron|vector|feature|mechanism|steering)|(?:harmful|unsafe) (?:requests?|responses?|prompts?|instructions?|outputs?|content)|model sabotage",
+  "security_patterns": {
+    "越狱": "jailbreak|jail.break|jailbreaking",
+    "对抗攻击与鲁棒性": "adversarial|adversar(y|ies)|robustness|robust alignment",
+    "提示注入": "prompt injection|indirect injection|instruction injection",
+    "后门与投毒": "backdoor|data poisoning|poisoning attack|sleeper agent",
+    "安全对齐与拒答": "\\bsafety\\b|\\bsecurity\\b|safe alignment|safety alignment|alignment attack|refusal|red[ -]team|harmful|harmfulness|toxicity|unsafe|guardrails?|guard models?|model sabotage",
+    "隐私与模型攻击": "membership inference|model extraction|model stealing|privacy leakage|training data extraction|data exfiltration"
+  },
+  "representation_pattern": "representations?|subspaces?|latent spaces?|hidden states?|activation[s]?|embedding[s]?|mechanistic|steering|refusal direction|safety direction|linear probe|sparse autoencoder|\\bsaes?\\b|concept vectors?|safety neurons?|safety circuits?",
+  "shared_pattern": "shared|common|universal|transferab|cross[ -]model|cross[ -]modal|cross[ -]lingual|cross[ -]architecture|modality gap|representation alignment|disentangl|safety generalization",
+  "arxiv_queries": [
+    "(all:\"language model\" OR all:\"vision language\" OR all:multimodal OR all:LLM OR all:VLM OR all:MLLM OR all:CLIP OR all:LLaVA) AND (all:jailbreak OR all:adversarial OR all:\"prompt injection\" OR all:safety OR all:security OR all:refusal OR all:backdoor OR all:poisoning OR all:\"red teaming\" OR all:\"membership inference\")"
+  ],
+  "openalex_queries": [
+    "(\"large language model\" OR \"language models\" OR LLM) AND (jailbreak OR adversarial OR \"prompt injection\" OR backdoor OR \"model safety\" OR \"model security\")",
+    "(\"vision language\" OR multimodal OR VLM OR MLLM) AND (jailbreak OR adversarial OR safety OR security OR refusal OR backdoor)",
+    "(\"language model\" OR \"vision language\" OR multimodal) AND (safety OR refusal OR jailbreak) AND (representation OR subspace OR steering OR activation OR \"hidden state\")"
+  ]
+}
