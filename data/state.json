@@ -52,7 +52,55 @@
     "title:steeringframesinnocuouschangesthatsteermultimodallanguagemodels": {
       "sent_at": "2026-12-08T11:55:25.522Z",
       "formal": false
+    },
+    "arxiv:2611.04972": {
+      "sent_at": "2026-12-09T13:16:59.494Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2611.04972": {
+      "sent_at": "2026-12-09T13:16:59.494Z",
+      "formal": false
+    },
+    "title:cagingvisionlanguagenavigationforleggedrobotsviabarriercertifiedsafetyarchitecture": {
+      "sent_at": "2026-12-09T13:16:59.494Z",
+      "formal": false
+    },
+    "doi:10.5281/zenodo.24304779": {
+      "sent_at": "2026-12-09T13:16:59.494Z",
+      "formal": false
+    },
+    "title:aiagentsandautonomoussystemsarchitecturereasoningandrealworldapplications": {
+      "sent_at": "2026-12-09T13:16:59.494Z",
+      "formal": false
+    },
+    "doi:10.5281/zenodo.24206789": {
+      "sent_at": "2026-12-09T13:16:59.494Z",
+      "formal": false
+    },
+    "title:phi4": {
+      "sent_at": "2026-12-09T13:16:59.494Z",
+      "formal": false
+    },
+    "arxiv:2609.36562": {
+      "sent_at": "2026-12-09T13:16:59.494Z",
+      "formal": true
+    },
+    "doi:10.1145/3767308.3835707": {
+      "sent_at": "2026-12-09T13:16:59.494Z",
+      "formal": true
+    },
+    "title:thinkingguarddecodingimplicithazardsviastepbystepriskattributioninmultimodallargelanguagemodels": {
+      "sent_at": "2026-12-09T13:16:59.494Z",
+      "formal": true
+    },
+    "doi:10.2196/94694": {
+      "sent_at": "2026-12-09T13:16:59.494Z",
+      "formal": true
+    },
+    "title:multimodalemotionrecognitionindoctorpatientcommunicationdevelopmentandvalidationofafeaturefusionmethodusingspeechandtextpretrainedmodels": {
+      "sent_at": "2026-12-09T13:16:59.494Z",
+      "formal": true
     }
   },
-  "last_success": "2026-12-08T11:55:25.522Z"
+  "last_success": "2026-12-09T13:16:59.494Z"
 }
