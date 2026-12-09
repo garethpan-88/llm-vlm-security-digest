@@ -26,7 +26,8 @@ jobs:
     steps:
       - name: 获取程序与去重记录
         uses: actions/checkout@v7
-
+        with:
+           ref: main
       - name: 准备 Node.js
         uses: actions/setup-node@v7
         with:
