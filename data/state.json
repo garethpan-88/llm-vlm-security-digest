@@ -100,7 +100,47 @@
     "title:multimodalemotionrecognitionindoctorpatientcommunicationdevelopmentandvalidationofafeaturefusionmethodusingspeechandtextpretrainedmodels": {
       "sent_at": "2026-12-09T13:16:59.494Z",
       "formal": true
+    },
+    "doi:10.1088/1361-6501/aec28c": {
+      "sent_at": "2026-12-09T21:16:27.420Z",
+      "formal": true
+    },
+    "title:semanticawaremultimodalevidenceintegrationwithalightweightlargelanguagemodelforrollingbearingfaultdiagnosis": {
+      "sent_at": "2026-12-09T21:16:27.420Z",
+      "formal": true
+    },
+    "doi:10.5281/zenodo.24328435": {
+      "sent_at": "2026-12-09T21:16:27.420Z",
+      "formal": false
+    },
+    "title:photovoltaichealthmonitoringadaptivecontrol": {
+      "sent_at": "2026-12-09T21:16:27.420Z",
+      "formal": false
+    },
+    "doi:10.21203/rs.3.rs-10922191/v1": {
+      "sent_at": "2026-12-09T21:16:27.420Z",
+      "formal": false
+    },
+    "title:uncertaintyawareembodiedartificialintelligencewithhybridreinforcementlearningandmodelpredictivecontrolforresilientheterogeneousmultirobotsystems": {
+      "sent_at": "2026-12-09T21:16:27.420Z",
+      "formal": false
+    },
+    "arxiv:2612.13157": {
+      "sent_at": "2026-12-09T21:16:27.420Z",
+      "formal": false
+    },
+    "title:oneperturbationisallyouneeduniversaltesttimedefenseforclipviaprototypeguidedbidirectionaloptimization": {
+      "sent_at": "2026-12-09T21:16:27.420Z",
+      "formal": false
+    },
+    "arxiv:2606.11661": {
+      "sent_at": "2026-12-09T21:16:27.420Z",
+      "formal": false
+    },
+    "title:learninginstanceadaptivelowrankorthogonalsubspacesforclotheschangingpersonreidentification": {
+      "sent_at": "2026-12-09T21:16:27.420Z",
+      "formal": false
     }
   },
-  "last_success": "2026-12-09T13:16:59.494Z"
+  "last_success": "2026-12-09T21:16:27.420Z"
 }
