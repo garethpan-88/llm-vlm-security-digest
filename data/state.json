@@ -140,7 +140,59 @@
     "title:learninginstanceadaptivelowrankorthogonalsubspacesforclotheschangingpersonreidentification": {
       "sent_at": "2026-12-09T21:16:27.420Z",
       "formal": false
+    },
+    "doi:10.1038/s41598-026-82533-3": {
+      "sent_at": "2026-12-10T22:59:00.239Z",
+      "formal": true
+    },
+    "title:healthgptpersonalformultimodalpatientspecificclinicaldecisionsupportusingpersonalisedlargelanguagemodels": {
+      "sent_at": "2026-12-10T22:59:00.239Z",
+      "formal": true
+    },
+    "arxiv:2612.06931": {
+      "sent_at": "2026-12-10T22:59:00.239Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2612.06931": {
+      "sent_at": "2026-12-10T22:59:00.239Z",
+      "formal": false
+    },
+    "title:towardsnontransferablemultimodallargelanguagemodelsvialanguageguidedvisualnullification": {
+      "sent_at": "2026-12-10T22:59:00.239Z",
+      "formal": false
+    },
+    "arxiv:2612.01889": {
+      "sent_at": "2026-12-10T22:59:00.239Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2612.01889": {
+      "sent_at": "2026-12-10T22:59:00.239Z",
+      "formal": false
+    },
+    "title:responseawaretriggerinjectionformllmcopyrighttracking": {
+      "sent_at": "2026-12-10T22:59:00.239Z",
+      "formal": false
+    },
+    "arxiv:2612.14241": {
+      "sent_at": "2026-12-10T22:59:00.239Z",
+      "formal": false
+    },
+    "title:towardssaferoboticperceptionablackboxdefenseagainsttypographicandvisualjailbreakattacksinlvlms": {
+      "sent_at": "2026-12-10T22:59:00.239Z",
+      "formal": false
+    },
+    "arxiv:2512.14751": {
+      "sent_at": "2026-12-10T22:59:00.239Z",
+      "formal": true
+    },
+    "doi:10.1145/3830454.3832745": {
+      "sent_at": "2026-12-10T22:59:00.239Z",
+      "formal": true
+    },
+    "title:oneleakawayhowpretrainedmodelexposureamplifiesjailbreakrisksinfinetunedllms": {
+      "sent_at": "2026-12-10T22:59:00.239Z",
+      "formal": true
     }
   },
-  "last_success": "2026-12-09T21:16:27.420Z"
+  "last_success": "2026-12-10T22:59:00.239Z"
 }
