@@ -192,7 +192,55 @@
     "title:oneleakawayhowpretrainedmodelexposureamplifiesjailbreakrisksinfinetunedllms": {
       "sent_at": "2026-12-10T22:59:00.239Z",
       "formal": true
+    },
+    "arxiv:2612.15812": {
+      "sent_at": "2026-12-11T23:40:50.623Z",
+      "formal": false
+    },
+    "title:forgetmeforgetthemhijackingunlearninginmultimodalllmswithadversarialimages": {
+      "sent_at": "2026-12-11T23:40:50.623Z",
+      "formal": false
+    },
+    "doi:10.17605/osf.io/wmt26": {
+      "sent_at": "2026-12-11T23:40:50.623Z",
+      "formal": false
+    },
+    "title:generativeartificialintelligenceforbloodgasinterpretationclinicalreasoningsafetyhybridarchitecturesandimplicationsfornursingascopingreview": {
+      "sent_at": "2026-12-11T23:40:50.623Z",
+      "formal": false
+    },
+    "arxiv:2609.02293": {
+      "sent_at": "2026-12-11T23:40:50.623Z",
+      "formal": true
+    },
+    "doi:10.1145/3830454.3846702": {
+      "sent_at": "2026-12-11T23:40:50.623Z",
+      "formal": true
+    },
+    "title:sealreinforcingglobalsafetyinmixtureofexpertsthroughsharedexpertalignment": {
+      "sent_at": "2026-12-11T23:40:50.623Z",
+      "formal": true
+    },
+    "arxiv:2612.14611": {
+      "sent_at": "2026-12-11T23:40:50.623Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2612.14611": {
+      "sent_at": "2026-12-11T23:40:50.623Z",
+      "formal": false
+    },
+    "title:geohyperageometryconstrainedhypernetworkforcontextconditionedloragenerationinmultimodaljailbreakdefense": {
+      "sent_at": "2026-12-11T23:40:50.623Z",
+      "formal": false
+    },
+    "doi:10.5281/zenodo.23849110": {
+      "sent_at": "2026-12-11T23:40:50.623Z",
+      "formal": false
+    },
+    "title:corporateenclosureofthelatentcommonsalgorithmicthrottlingcognitiveprostheticsandtheexclusionofneurodivergenthumanrightsdefenders": {
+      "sent_at": "2026-12-11T23:40:50.623Z",
+      "formal": false
     }
   },
-  "last_success": "2026-12-10T22:59:00.239Z"
+  "last_success": "2026-12-11T23:40:50.623Z"
 }
