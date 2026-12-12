@@ -240,7 +240,63 @@
     "title:corporateenclosureofthelatentcommonsalgorithmicthrottlingcognitiveprostheticsandtheexclusionofneurodivergenthumanrightsdefenders": {
       "sent_at": "2026-12-11T23:40:50.623Z",
       "formal": false
+    },
+    "arxiv:2612.12805": {
+      "sent_at": "2026-12-12T22:23:31.860Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2612.12805": {
+      "sent_at": "2026-12-12T22:23:31.860Z",
+      "formal": false
+    },
+    "title:instruct2alertdecouplingvisualverificationfromtemporalalertcontrolinvideosafetymonitoring": {
+      "sent_at": "2026-12-12T22:23:31.860Z",
+      "formal": false
+    },
+    "arxiv:2612.10652": {
+      "sent_at": "2026-12-12T22:23:31.860Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2612.10652": {
+      "sent_at": "2026-12-12T22:23:31.860Z",
+      "formal": false
+    },
+    "title:beyondsteeringvectorslineartononlinearsubspacetransformationforinferencetimevlmsafety": {
+      "sent_at": "2026-12-12T22:23:31.860Z",
+      "formal": false
+    },
+    "arxiv:2612.09619": {
+      "sent_at": "2026-12-12T22:23:31.860Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2612.09619": {
+      "sent_at": "2026-12-12T22:23:31.860Z",
+      "formal": false
+    },
+    "title:gradualadversarialtransitionalignmentforrobustvisionlanguagemodels": {
+      "sent_at": "2026-12-12T22:23:31.860Z",
+      "formal": false
+    },
+    "arxiv:2612.03080": {
+      "sent_at": "2026-12-12T22:23:31.860Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2612.03080": {
+      "sent_at": "2026-12-12T22:23:31.860Z",
+      "formal": false
+    },
+    "title:saferoutemoesafetycriticalityawaredeterministicroutingforrealtimedrivingvisionlanguageactionmodels": {
+      "sent_at": "2026-12-12T22:23:31.860Z",
+      "formal": false
+    },
+    "doi:10.1038/s41598-026-82024-5": {
+      "sent_at": "2026-12-12T22:23:31.860Z",
+      "formal": true
+    },
+    "title:adversarialpromptdetectionviacontrastivedualencodertransformerforzerodayjailbreakdefensebasedonadversentinelllmmodel": {
+      "sent_at": "2026-12-12T22:23:31.860Z",
+      "formal": true
     }
   },
-  "last_success": "2026-12-11T23:40:50.623Z"
+  "last_success": "2026-12-12T22:23:31.860Z"
 }
