@@ -296,7 +296,55 @@
     "title:adversarialpromptdetectionviacontrastivedualencodertransformerforzerodayjailbreakdefensebasedonadversentinelllmmodel": {
       "sent_at": "2026-12-12T22:23:31.860Z",
       "formal": true
+    },
+    "doi:10.1145/3862739.3863373": {
+      "sent_at": "2026-12-13T21:51:34.085Z",
+      "formal": true
+    },
+    "title:warpquerybasedgeometricattackson3dvisionlanguageactionmodels": {
+      "sent_at": "2026-12-13T21:51:34.085Z",
+      "formal": true
+    },
+    "doi:10.1145/3862739.3863317": {
+      "sent_at": "2026-12-13T21:51:34.085Z",
+      "formal": true
+    },
+    "title:finegraineddynamictesttimeadversarialdefensewithdualanchorsforcliprobustness": {
+      "sent_at": "2026-12-13T21:51:34.085Z",
+      "formal": true
+    },
+    "doi:10.1145/3862739.3863377": {
+      "sent_at": "2026-12-13T21:51:34.085Z",
+      "formal": true
+    },
+    "title:beforethefirsttokenpredictinginputriskandunsaferesponsesfrommultimodalhiddenstates": {
+      "sent_at": "2026-12-13T21:51:34.085Z",
+      "formal": true
+    },
+    "arxiv:2612.16247": {
+      "sent_at": "2026-12-13T21:51:34.085Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2612.16247": {
+      "sent_at": "2026-12-13T21:51:34.085Z",
+      "formal": false
+    },
+    "title:badroutecontentagnosticbackdoorattacksonvisionlanguageretrievalaugmentedgeneration": {
+      "sent_at": "2026-12-13T21:51:34.085Z",
+      "formal": false
+    },
+    "arxiv:2612.12682": {
+      "sent_at": "2026-12-13T21:51:34.085Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2612.12682": {
+      "sent_at": "2026-12-13T21:51:34.085Z",
+      "formal": false
+    },
+    "title:adaptiveslmbasedguardrailsviahybridlosslorafinetuningforadversarialrobustness": {
+      "sent_at": "2026-12-13T21:51:34.085Z",
+      "formal": false
     }
   },
-  "last_success": "2026-12-12T22:23:31.860Z"
+  "last_success": "2026-12-13T21:51:34.085Z"
 }
