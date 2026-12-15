@@ -344,7 +344,59 @@
     "title:adaptiveslmbasedguardrailsviahybridlosslorafinetuningforadversarialrobustness": {
       "sent_at": "2026-12-13T21:51:34.085Z",
       "formal": false
+    },
+    "arxiv:2612.17862": {
+      "sent_at": "2026-12-15T02:00:52.965Z",
+      "formal": false
+    },
+    "title:wheredoes4bitquantizationbreakthesafetyofvisionlanguagemodels": {
+      "sent_at": "2026-12-15T02:00:52.965Z",
+      "formal": false
+    },
+    "arxiv:2611.27339": {
+      "sent_at": "2026-12-15T02:00:52.965Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2611.27339": {
+      "sent_at": "2026-12-15T02:00:52.965Z",
+      "formal": false
+    },
+    "title:unimodalshortcutsandjointsceneintentdependenceinvisionlanguagesafetyrepresentations": {
+      "sent_at": "2026-12-15T02:00:52.965Z",
+      "formal": false
+    },
+    "doi:10.1016/j.neucom.2026.135937": {
+      "sent_at": "2026-12-15T02:00:52.965Z",
+      "formal": true
+    },
+    "title:crossmodalsafetycomponentsteeringforaudiolanguagemodeljailbreakdefense": {
+      "sent_at": "2026-12-15T02:00:52.965Z",
+      "formal": true
+    },
+    "arxiv:2612.02865": {
+      "sent_at": "2026-12-15T02:00:52.965Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2612.02865": {
+      "sent_at": "2026-12-15T02:00:52.965Z",
+      "formal": false
+    },
+    "title:whatgetslostinthemixrevisitingtheuniversalrefusaldirectionundermultilingualblending": {
+      "sent_at": "2026-12-15T02:00:52.965Z",
+      "formal": false
+    },
+    "arxiv:2611.18026": {
+      "sent_at": "2026-12-15T02:00:52.965Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2611.18026": {
+      "sent_at": "2026-12-15T02:00:52.965Z",
+      "formal": false
+    },
+    "title:ageneralizableapproachtosafetyawareroboticbehaviorplanningwithanexplicitconstraintspace": {
+      "sent_at": "2026-12-15T02:00:52.965Z",
+      "formal": false
     }
   },
-  "last_success": "2026-12-13T21:51:34.085Z"
+  "last_success": "2026-12-15T02:00:52.965Z"
 }
