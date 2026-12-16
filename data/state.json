@@ -440,7 +440,55 @@
     "title:saevotingauditablefeaturelevelcrosslingualsafetyalignmentviasparseautoencoders": {
       "sent_at": "2026-12-16T02:27:14.696Z",
       "formal": false
+    },
+    "arxiv:2612.24159": {
+      "sent_at": "2026-12-16T17:22:25.187Z",
+      "formal": false
+    },
+    "title:thecompressiontaxanauditofhowposttrainingquantizationredistributessafetyandfairnessfailuresinopenlanguagemodels": {
+      "sent_at": "2026-12-16T17:22:25.187Z",
+      "formal": false
+    },
+    "doi:10.54254/2755-2721/2027.39038": {
+      "sent_at": "2026-12-16T17:22:25.187Z",
+      "formal": true
+    },
+    "title:theevolutionoftextualjailbreakattacksanddefensesforlargelanguagemodels": {
+      "sent_at": "2026-12-16T17:22:25.187Z",
+      "formal": true
+    },
+    "arxiv:2612.18672": {
+      "sent_at": "2026-12-16T17:22:25.187Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2612.18672": {
+      "sent_at": "2026-12-16T17:22:25.187Z",
+      "formal": false
+    },
+    "title:refusalbeyondtrainingdepthrepresentationbehaviordissociationinloopedlanguagemodels": {
+      "sent_at": "2026-12-16T17:22:25.187Z",
+      "formal": false
+    },
+    "arxiv:2608.05909": {
+      "sent_at": "2026-12-16T17:22:25.187Z",
+      "formal": true
+    },
+    "doi:10.1145/3830454.3832599": {
+      "sent_at": "2026-12-16T17:22:25.187Z",
+      "formal": true
+    },
+    "title:mmalignersafeguardingmultimodallargelanguagemodelsthroughrepresentationcalibration": {
+      "sent_at": "2026-12-16T17:22:25.187Z",
+      "formal": true
+    },
+    "doi:10.54254/2755-2721/2027.39783": {
+      "sent_at": "2026-12-16T17:22:25.187Z",
+      "formal": true
+    },
+    "title:safetyalignmentdegradationbeforeduringandafterfinetuninglargelanguagemodels": {
+      "sent_at": "2026-12-16T17:22:25.187Z",
+      "formal": true
     }
   },
-  "last_success": "2026-12-16T02:27:14.696Z"
+  "last_success": "2026-12-16T17:22:25.187Z"
 }
