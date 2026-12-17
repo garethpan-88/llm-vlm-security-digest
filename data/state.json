@@ -488,7 +488,55 @@
     "title:safetyalignmentdegradationbeforeduringandafterfinetuninglargelanguagemodels": {
       "sent_at": "2026-12-16T17:22:25.187Z",
       "formal": true
+    },
+    "doi:10.20944/preprints202612.1571.v1": {
+      "sent_at": "2026-12-17T13:20:23.156Z",
+      "formal": false
+    },
+    "title:securityandsafetyinmultimodallargelanguagemodelsabenchmarkdrivenanalysisofattackshallucinationsanddefenses": {
+      "sent_at": "2026-12-17T13:20:23.156Z",
+      "formal": false
+    },
+    "arxiv:2512.23132": {
+      "sent_at": "2026-12-17T13:20:23.156Z",
+      "formal": true
+    },
+    "doi:10.1145/3780095": {
+      "sent_at": "2026-12-17T13:20:23.156Z",
+      "formal": true
+    },
+    "title:multiagentaiframeworkforthreatmitigationandresilienceinmachinelearningsystems": {
+      "sent_at": "2026-12-17T13:20:23.156Z",
+      "formal": true
+    },
+    "arxiv:2612.26318": {
+      "sent_at": "2026-12-17T13:20:23.156Z",
+      "formal": false
+    },
+    "title:controllingfeaturerelianceinradiologyfoundationmodelsthroughrepresentationshaping": {
+      "sent_at": "2026-12-17T13:20:23.156Z",
+      "formal": false
+    },
+    "doi:10.3390/engproc2026169021": {
+      "sent_at": "2026-12-17T13:20:23.156Z",
+      "formal": true
+    },
+    "title:asecuritymiddlewareasamodulartoolandmcpserverfordetectingimagescalingattacksinagenticmultimodalai": {
+      "sent_at": "2026-12-17T13:20:23.156Z",
+      "formal": true
+    },
+    "arxiv:2611.38305": {
+      "sent_at": "2026-12-17T13:20:23.156Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2611.38305": {
+      "sent_at": "2026-12-17T13:20:23.156Z",
+      "formal": false
+    },
+    "title:steeringmultistakeholdernegotiationstowardsabalancedsolutionwithllmagentsafoodsafetycasestudy": {
+      "sent_at": "2026-12-17T13:20:23.156Z",
+      "formal": false
     }
   },
-  "last_success": "2026-12-16T17:22:25.187Z"
+  "last_success": "2026-12-17T13:20:23.156Z"
 }
