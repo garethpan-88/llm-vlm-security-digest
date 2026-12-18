@@ -536,7 +536,51 @@
     "title:steeringmultistakeholdernegotiationstowardsabalancedsolutionwithllmagentsafoodsafetycasestudy": {
       "sent_at": "2026-12-17T13:20:23.156Z",
       "formal": false
+    },
+    "arxiv:2502.13095": {
+      "sent_at": "2026-12-18T12:56:59.986Z",
+      "formal": false
+    },
+    "title:understandingandrectifyingsafetyperceptiondistortioninvlms": {
+      "sent_at": "2026-12-18T12:56:59.986Z",
+      "formal": false
+    },
+    "doi:10.1145/3875017": {
+      "sent_at": "2026-12-18T12:56:59.986Z",
+      "formal": true
+    },
+    "title:jailbreakingllmsasurveyofattacksdefensesandevaluation": {
+      "sent_at": "2026-12-18T12:56:59.986Z",
+      "formal": true
+    },
+    "doi:10.5281/zenodo.25204050": {
+      "sent_at": "2026-12-18T12:56:59.986Z",
+      "formal": false
+    },
+    "title:openaxiomaticintegrationframeworkoaifv21dualpillarmainthesisnormalizedterminologyinventoryv11andconsumerhardwarefoursuiteempiricalverificationarchive": {
+      "sent_at": "2026-12-18T12:56:59.986Z",
+      "formal": false
+    },
+    "arxiv:2609.34641": {
+      "sent_at": "2026-12-18T12:56:59.986Z",
+      "formal": false
+    },
+    "title:backdoorasprobetesttimeadversarialdefenseforclip": {
+      "sent_at": "2026-12-18T12:56:59.986Z",
+      "formal": false
+    },
+    "arxiv:2611.35741": {
+      "sent_at": "2026-12-18T12:56:59.986Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2611.35741": {
+      "sent_at": "2026-12-18T12:56:59.986Z",
+      "formal": false
+    },
+    "title:abstentionisnotrefusalbutitaffectssafetyoflargelanguagemodels": {
+      "sent_at": "2026-12-18T12:56:59.986Z",
+      "formal": false
     }
   },
-  "last_success": "2026-12-17T13:20:23.156Z"
+  "last_success": "2026-12-18T12:56:59.986Z"
 }
