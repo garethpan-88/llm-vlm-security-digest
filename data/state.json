@@ -580,7 +580,51 @@
     "title:abstentionisnotrefusalbutitaffectssafetyoflargelanguagemodels": {
       "sent_at": "2026-12-18T12:56:59.986Z",
       "formal": false
+    },
+    "doi:10.1007/s42452-026-09907-0": {
+      "sent_at": "2026-12-20T12:31:45.668Z",
+      "formal": true
+    },
+    "title:projectorguidedblackboxtargetedattacksviaqueryalignmentinvisionlanguagemodels": {
+      "sent_at": "2026-12-20T12:31:45.668Z",
+      "formal": true
+    },
+    "arxiv:2612.28459": {
+      "sent_at": "2026-12-20T12:31:45.668Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2612.28459": {
+      "sent_at": "2026-12-20T12:31:45.668Z",
+      "formal": false
+    },
+    "title:onespacedynamicallymanydetectorsoodandfewshotdetectionofadversarialinputstovlapoliciestowardselfevolvingrobotdefenses": {
+      "sent_at": "2026-12-20T12:31:45.668Z",
+      "formal": false
+    },
+    "doi:10.5281/zenodo.25420440": {
+      "sent_at": "2026-12-20T12:31:45.668Z",
+      "formal": false
+    },
+    "title:sparsesupportsafetyprobesinlargelanguagemodelscrossarchitecturegeneralizationandextremequantization": {
+      "sent_at": "2026-12-20T12:31:45.668Z",
+      "formal": false
+    },
+    "doi:10.5281/zenodo.25432451": {
+      "sent_at": "2026-12-20T12:31:45.668Z",
+      "formal": false
+    },
+    "title:thefrozenonebytecomplexitygateadeterministicauditablesubmicrojoulerouterforcostawarellmmodelselectionanditssurfaceceiling": {
+      "sent_at": "2026-12-20T12:31:45.668Z",
+      "formal": false
+    },
+    "doi:10.5281/zenodo.25061890": {
+      "sent_at": "2026-12-20T12:31:45.668Z",
+      "formal": false
+    },
+    "title:llmp4evaluationtestbedandresults": {
+      "sent_at": "2026-12-20T12:31:45.668Z",
+      "formal": false
     }
   },
-  "last_success": "2026-12-19T12:26:14.821Z"
+  "last_success": "2026-12-20T12:31:45.668Z"
 }
