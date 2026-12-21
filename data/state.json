@@ -624,7 +624,47 @@
     "title:llmp4evaluationtestbedandresults": {
       "sent_at": "2026-12-20T12:31:45.668Z",
       "formal": false
+    },
+    "arxiv:2602.10161": {
+      "sent_at": "2026-12-21T15:40:25.594Z",
+      "formal": false
+    },
+    "title:omnisafetyundercrossmodalityconflictvulnerabilitiesdynamicsmechanismsandefficientalignment": {
+      "sent_at": "2026-12-21T15:40:25.594Z",
+      "formal": false
+    },
+    "arxiv:2612.29802": {
+      "sent_at": "2026-12-21T15:40:25.594Z",
+      "formal": false
+    },
+    "title:safetyfragilityisaroutingproblemtheattentionbottleneckbetweenharmdetectionandrefusal": {
+      "sent_at": "2026-12-21T15:40:25.594Z",
+      "formal": false
+    },
+    "arxiv:2612.29727": {
+      "sent_at": "2026-12-21T15:40:25.594Z",
+      "formal": false
+    },
+    "title:defenseagainstlatentadversarialbehaviorsinopenweightllms": {
+      "sent_at": "2026-12-21T15:40:25.594Z",
+      "formal": false
+    },
+    "arxiv:2604.15494": {
+      "sent_at": "2026-12-21T15:40:25.594Z",
+      "formal": false
+    },
+    "title:protottaexplainabletesttimeadaptationviaprototypeguidance": {
+      "sent_at": "2026-12-21T15:40:25.594Z",
+      "formal": false
+    },
+    "doi:10.5281/zenodo.25408566": {
+      "sent_at": "2026-12-21T15:40:25.594Z",
+      "formal": false
+    },
+    "title:artificialintelligencedesktopproversion20elenscientificstudioforaideeplearningllmsfrontieraicomputervisionmlopsradioastronomyquantumcomputingtechnicalspecificationauthorshipproof": {
+      "sent_at": "2026-12-21T15:40:25.594Z",
+      "formal": false
     }
   },
-  "last_success": "2026-12-20T12:31:45.668Z"
+  "last_success": "2026-12-21T15:40:25.594Z"
 }
