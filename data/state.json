@@ -704,7 +704,51 @@
     "title:decodablebutnotroutedhowtextderivedrefusalseesharmfulimagesinvisionlanguagemodels": {
       "sent_at": "2026-12-22T14:15:57.808Z",
       "formal": false
+    },
+    "arxiv:2607.05180": {
+      "sent_at": "2026-12-23T13:58:20.732Z",
+      "formal": false
+    },
+    "title:vlmcasevisionlanguagemodelenabledcontextadaptivesafetyenvelopesforanticipatorysafeautonomousdriving": {
+      "sent_at": "2026-12-23T13:58:20.732Z",
+      "formal": false
+    },
+    "arxiv:2612.11053": {
+      "sent_at": "2026-12-23T13:58:20.732Z",
+      "formal": false
+    },
+    "title:crossmodelrefusaltransfer": {
+      "sent_at": "2026-12-23T13:58:20.732Z",
+      "formal": false
+    },
+    "doi:10.85823/x8c0-jx28": {
+      "sent_at": "2026-12-23T13:58:20.732Z",
+      "formal": true
+    },
+    "title:fromrecognitiontorefusalmappingsafetyformationzonesacrossmodelarchitectures": {
+      "sent_at": "2026-12-23T13:58:20.732Z",
+      "formal": true
+    },
+    "arxiv:2612.35118": {
+      "sent_at": "2026-12-23T13:58:20.732Z",
+      "formal": false
+    },
+    "doi:10.48550/arxiv.2612.35118": {
+      "sent_at": "2026-12-23T13:58:20.732Z",
+      "formal": false
+    },
+    "title:personaasaconstructindexedbasisaconceptualframeworkandascopingreviewfortheinterpretabilityandsafetyoflargelanguagemodels": {
+      "sent_at": "2026-12-23T13:58:20.732Z",
+      "formal": false
+    },
+    "arxiv:2612.35721": {
+      "sent_at": "2026-12-23T13:58:20.732Z",
+      "formal": false
+    },
+    "title:notallsafetyfailuresarealikedissectingcrosslingualrefusalbehavior": {
+      "sent_at": "2026-12-23T13:58:20.732Z",
+      "formal": false
     }
   },
-  "last_success": "2026-12-22T14:15:57.808Z"
+  "last_success": "2026-12-23T13:58:20.732Z"
 }
