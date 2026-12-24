@@ -748,7 +748,51 @@
     "title:notallsafetyfailuresarealikedissectingcrosslingualrefusalbehavior": {
       "sent_at": "2026-12-23T13:58:20.732Z",
       "formal": false
+    },
+    "arxiv:2612.39152": {
+      "sent_at": "2026-12-24T14:00:33.279Z",
+      "formal": false
+    },
+    "title:investigatingsharedsafetyrepresentationsacrosslanguagesandmodalitiesviamechanisticinterpretability": {
+      "sent_at": "2026-12-24T14:00:33.279Z",
+      "formal": false
+    },
+    "doi:10.1109/tifs.2026.3757604": {
+      "sent_at": "2026-12-24T14:00:33.279Z",
+      "formal": true
+    },
+    "title:latentsafetyboundaryprobingforautomatedjailbreakattacksonlargelanguagemodels": {
+      "sent_at": "2026-12-24T14:00:33.279Z",
+      "formal": true
+    },
+    "arxiv:2405.07459": {
+      "sent_at": "2026-12-24T14:00:33.279Z",
+      "formal": false
+    },
+    "doi:10.1109/icme59968.2025.11210038": {
+      "sent_at": "2026-12-24T14:00:33.279Z",
+      "formal": false
+    },
+    "title:daplintegrationofpositiveandnegativedescriptionsintextbasedpersonsearch": {
+      "sent_at": "2026-12-24T14:00:33.279Z",
+      "formal": false
+    },
+    "arxiv:2612.36485": {
+      "sent_at": "2026-12-24T14:00:33.279Z",
+      "formal": false
+    },
+    "title:counterfactualsparsematchingforshiftrobustretrievalincameranetworks": {
+      "sent_at": "2026-12-24T14:00:33.279Z",
+      "formal": false
+    },
+    "arxiv:2602.10098": {
+      "sent_at": "2026-12-24T14:00:33.279Z",
+      "formal": false
+    },
+    "title:vlajepaenhancingvisionlanguageactionmodelwithlatentworldmodel": {
+      "sent_at": "2026-12-24T14:00:33.279Z",
+      "formal": false
     }
   },
-  "last_success": "2026-12-23T13:58:20.732Z"
+  "last_success": "2026-12-24T14:00:33.279Z"
 }
