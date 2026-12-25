@@ -792,7 +792,47 @@
     "title:vlajepaenhancingvisionlanguageactionmodelwithlatentworldmodel": {
       "sent_at": "2026-12-24T14:00:33.279Z",
       "formal": false
+    },
+    "arxiv:2612.40825": {
+      "sent_at": "2026-12-25T13:58:34.971Z",
+      "formal": false
+    },
+    "title:areimagesnecessaryforvisualsafetyalignment": {
+      "sent_at": "2026-12-25T13:58:34.971Z",
+      "formal": false
+    },
+    "arxiv:2612.39982": {
+      "sent_at": "2026-12-25T13:58:34.971Z",
+      "formal": false
+    },
+    "title:multimodalagenticaiforunifiedattackidentificationinisacsystems": {
+      "sent_at": "2026-12-25T13:58:34.971Z",
+      "formal": false
+    },
+    "arxiv:2611.27421": {
+      "sent_at": "2026-12-25T13:58:34.971Z",
+      "formal": false
+    },
+    "title:orbitoffsetbasedactivationsteeringforcrosslingualmultimodalfactverification": {
+      "sent_at": "2026-12-25T13:58:34.971Z",
+      "formal": false
+    },
+    "arxiv:2607.13429": {
+      "sent_at": "2026-12-25T13:58:34.971Z",
+      "formal": false
+    },
+    "title:generalizablevlafinetuningviarepresentationanchoringandlanguageactionalignment": {
+      "sent_at": "2026-12-25T13:58:34.971Z",
+      "formal": false
+    },
+    "arxiv:2612.40649": {
+      "sent_at": "2026-12-25T13:58:34.971Z",
+      "formal": false
+    },
+    "title:qspromptquotientspectralsoftpromptforjailbreakdefenseinvisionlanguagemodels": {
+      "sent_at": "2026-12-25T13:58:34.971Z",
+      "formal": false
     }
   },
-  "last_success": "2026-12-24T14:00:33.279Z"
+  "last_success": "2026-12-25T13:58:34.971Z"
 }
