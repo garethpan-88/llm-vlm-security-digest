@@ -1004,7 +1004,47 @@
     "title:dolanguagemodelsreassesssafetywhenthetaskchanges": {
       "sent_at": "2026-12-29T15:10:23.963Z",
       "formal": false
+    },
+    "arxiv:2612.46006": {
+      "sent_at": "2026-12-30T14:29:44.062Z",
+      "formal": false
+    },
+    "title:canaryipiturningmodelsusceptibilityintoadefenseagainstvisualindirectpromptinjection": {
+      "sent_at": "2026-12-30T14:29:44.062Z",
+      "formal": false
+    },
+    "arxiv:2612.47121": {
+      "sent_at": "2026-12-30T14:29:44.062Z",
+      "formal": false
+    },
+    "title:democratizingaisafetytrainingaframeworkforfederatedinferenceguardraildeployedonlanguagemodels": {
+      "sent_at": "2026-12-30T14:29:44.062Z",
+      "formal": false
+    },
+    "doi:10.6084/m9.figshare.35515147": {
+      "sent_at": "2026-12-30T14:29:44.062Z",
+      "formal": false
+    },
+    "title:epiforkepistemiccontextforkingandboundedchannelauthorityfordynamictoolusingagents": {
+      "sent_at": "2026-12-30T14:29:44.062Z",
+      "formal": false
+    },
+    "arxiv:2612.45533": {
+      "sent_at": "2026-12-30T14:29:44.062Z",
+      "formal": false
+    },
+    "title:erosionisnotevidenceofinheritanceseparatingmodelimitationfromrefusalbehaviorinllms": {
+      "sent_at": "2026-12-30T14:29:44.062Z",
+      "formal": false
+    },
+    "doi:10.20944/preprints202612.2831.v1": {
+      "sent_at": "2026-12-30T14:29:44.062Z",
+      "formal": false
+    },
+    "title:ablateanopensourceabliterationtoolkitforuncensoredllms": {
+      "sent_at": "2026-12-30T14:29:44.062Z",
+      "formal": false
     }
   },
-  "last_success": "2026-12-29T15:10:23.963Z"
+  "last_success": "2026-12-30T14:29:44.062Z"
 }
