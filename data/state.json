@@ -1044,7 +1044,47 @@
     "title:ablateanopensourceabliterationtoolkitforuncensoredllms": {
       "sent_at": "2026-12-30T14:29:44.062Z",
       "formal": false
+    },
+    "doi:10.62527/joiv.10.6-2.7088": {
+      "sent_at": "2026-12-31T14:41:02.698Z",
+      "formal": true
+    },
+    "title:visionlanguagealignmentformonoculardepthestimation": {
+      "sent_at": "2026-12-31T14:41:02.698Z",
+      "formal": true
+    },
+    "doi:10.5281/zenodo.25784252": {
+      "sent_at": "2026-12-31T14:41:02.698Z",
+      "formal": false
+    },
+    "title:cybersecurityenabledaisemiconductorchipsandautonomousaisystemshardwarerootedexecutionauthoritycryptographicconsequenceboundfinalitysecuregpunpuarchitecturesandagenticaisafety": {
+      "sent_at": "2026-12-31T14:41:02.698Z",
+      "formal": false
+    },
+    "arxiv:2612.48975": {
+      "sent_at": "2026-12-31T14:41:02.698Z",
+      "formal": false
+    },
+    "title:uncertaintyguidedgeoevidenceagenticrerankingforgroundtosatellitegeolocalizationwithlimitedfieldofview": {
+      "sent_at": "2026-12-31T14:41:02.698Z",
+      "formal": false
+    },
+    "arxiv:2612.48454": {
+      "sent_at": "2026-12-31T14:41:02.698Z",
+      "formal": false
+    },
+    "title:whentherobotseyeiscaptureddiagnosingandsuppressingobjectanchoredvisualshortcutsindeployedrobotfoundationmodels": {
+      "sent_at": "2026-12-31T14:41:02.698Z",
+      "formal": false
+    },
+    "doi:10.21203/rs.3.rs-12242003/v1": {
+      "sent_at": "2026-12-31T14:41:02.698Z",
+      "formal": false
+    },
+    "title:fromemergencetomindemergenceaperpetualdrivemoduleanditsintegrationwithaknowledgebackbone": {
+      "sent_at": "2026-12-31T14:41:02.698Z",
+      "formal": false
     }
   },
-  "last_success": "2026-12-30T14:29:44.062Z"
+  "last_success": "2026-12-31T14:41:02.698Z"
 }
