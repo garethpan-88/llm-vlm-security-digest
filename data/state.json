@@ -1084,7 +1084,51 @@
     "title:fromemergencetomindemergenceaperpetualdrivemoduleanditsintegrationwithaknowledgebackbone": {
       "sent_at": "2026-12-31T14:41:02.698Z",
       "formal": false
+    },
+    "arxiv:2604.16515": {
+      "sent_at": "2027-01-01T15:05:04.562Z",
+      "formal": false
+    },
+    "doi:10.18653/v1/2026.findings-acl.788": {
+      "sent_at": "2027-01-01T15:05:04.562Z",
+      "formal": false
+    },
+    "title:pennywisepixelfoolishbypassingpriceconstraintsinmultimodalagentsviavisualadversarialperturbations": {
+      "sent_at": "2027-01-01T15:05:04.562Z",
+      "formal": false
+    },
+    "doi:10.32604/cmc.2026.089282": {
+      "sent_at": "2027-01-01T15:05:04.562Z",
+      "formal": true
+    },
+    "title:evidencegroundedmultimodalsemanticdrivingegmsdrivecontrolledsyntheticmechanismevaluationandpowerinformedsafetyvalidationplanningformixedtrafficdriving": {
+      "sent_at": "2027-01-01T15:05:04.562Z",
+      "formal": true
+    },
+    "arxiv:2612.49773": {
+      "sent_at": "2027-01-01T15:05:04.562Z",
+      "formal": false
+    },
+    "title:dualtcvadualpathtextconditionedvisualadaptationformultilabelzeroshotlearning": {
+      "sent_at": "2027-01-01T15:05:04.562Z",
+      "formal": false
+    },
+    "arxiv:2608.01008": {
+      "sent_at": "2027-01-01T15:05:04.562Z",
+      "formal": false
+    },
+    "title:towardfinegrainedforgettingattributeunlearningformultimodallargelanguagemodels": {
+      "sent_at": "2027-01-01T15:05:04.562Z",
+      "formal": false
+    },
+    "doi:10.32604/cmc.2026.088857": {
+      "sent_at": "2027-01-01T15:05:04.562Z",
+      "formal": true
+    },
+    "title:mtddaptmultimodaltextdistributionawaredeepadversarialprompttuningforrobustvisionlanguagerepresentationlearning": {
+      "sent_at": "2027-01-01T15:05:04.562Z",
+      "formal": true
     }
   },
-  "last_success": "2026-12-31T14:41:02.698Z"
+  "last_success": "2027-01-01T15:05:04.562Z"
 }
