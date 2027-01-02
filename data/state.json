@@ -1128,7 +1128,47 @@
     "title:mtddaptmultimodaltextdistributionawaredeepadversarialprompttuningforrobustvisionlanguagerepresentationlearning": {
       "sent_at": "2027-01-01T15:05:04.562Z",
       "formal": true
+    },
+    "arxiv:2608.18628": {
+      "sent_at": "2027-01-02T13:51:58.070Z",
+      "formal": true
+    },
+    "doi:10.48550/arxiv.2608.18628": {
+      "sent_at": "2027-01-02T13:51:58.070Z",
+      "formal": true
+    },
+    "title:whensafetyoverridesvisionexploringdynamicsbetweenvisioninfluenceandsafetyalignmentinvisionlanguagemodels": {
+      "sent_at": "2027-01-02T13:51:58.070Z",
+      "formal": true
+    },
+    "title:fromimagestostructuralevaluationconditioninformedaibasedapproachesforimprovingexistingbridgesmanagement": {
+      "sent_at": "2027-01-02T13:51:58.070Z",
+      "formal": false
+    },
+    "doi:10.5281/zenodo.25302845": {
+      "sent_at": "2027-01-02T13:51:58.070Z",
+      "formal": false
+    },
+    "title:thescaledbottleneckwidthscalinglawsformonitoringalatentneuralesechannelwithafrozenbyte": {
+      "sent_at": "2027-01-02T13:51:58.070Z",
+      "formal": false
+    },
+    "doi:10.5281/zenodo.25207562": {
+      "sent_at": "2027-01-02T13:51:58.070Z",
+      "formal": false
+    },
+    "title:thelegiblebottleneckwhatafrozendecisionbytecanandcannotmonitoronalatentneuralesechannel": {
+      "sent_at": "2027-01-02T13:51:58.070Z",
+      "formal": false
+    },
+    "doi:10.5281/zenodo.25172663": {
+      "sent_at": "2027-01-02T13:51:58.070Z",
+      "formal": false
+    },
+    "title:typesettingisnotepistemologyonmathinesspastelbargraphsthe00asrillusionandthe50turngoldfishhorizon": {
+      "sent_at": "2027-01-02T13:51:58.070Z",
+      "formal": false
     }
   },
-  "last_success": "2027-01-01T15:05:04.562Z"
+  "last_success": "2027-01-02T13:51:58.070Z"
 }
